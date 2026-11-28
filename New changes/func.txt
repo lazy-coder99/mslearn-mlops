@@ -1,3 +1,2 @@
-thinking of showing merge conflict.
 def func():
-    this is the change;
+    some change;
